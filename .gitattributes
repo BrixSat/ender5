@@ -19,3 +19,4 @@
 *.fon binary
 *.bin binary
 *.woff binary
+*.hex -text

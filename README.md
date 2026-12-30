@@ -2,7 +2,7 @@
 
 Marlin 2.1.3 for a Creality Ender-5 Pro with the Melzi board (ATmega1284P), the stock CR-10 style screen and a BLTouch. Based on Marlin's `Creality/Ender-5/CrealityV1` example.
 
-> **Untested on a printer.** `firmware/ender5pro-marlin-2.1.3-TEST.hex` was built with avr-gcc 15, not Marlin's usual avr-gcc 7.3. Do not flash it: rebuild with the usual compiler first, and back up the firmware already on the board.
+> **Not yet tested on a printer.** `firmware/ender5pro-marlin-2.1.3.hex` was built with Marlin's usual avr-gcc 7.3 and uses 129,208 of 130,048 bytes, which assumes a 1 KB Optiboot bootloader. Back up the firmware already on the board and check its bootloader before flashing.
 
 ## Settings
 
